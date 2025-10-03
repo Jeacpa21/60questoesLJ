@@ -1,0 +1,10 @@
+h_ini, m_ini, h_fim, m_fim = map(int, input().split())
+inicio = h_ini * 60 + m_ini
+fim = h_fim * 60 + m_fim
+if fim <= inicio:
+    fim += 24 * 60
+duracao = fim - inicio
+horas = duracao // 60
+minutos = duracao % 60
+
+print(f"O JOGO DUROU {horas} HORA(S) E {minutos} MINUTO(S)")

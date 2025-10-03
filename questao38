@@ -1,0 +1,7 @@
+mes = int(input())
+
+meses = ["January", "February", "March", "April", "May", "June",
+         "July", "August", "September", "October", "November", "December"]
+
+if 1 <= mes <= 12:
+    print(meses[mes - 1])

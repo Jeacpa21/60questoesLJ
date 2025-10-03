@@ -1,0 +1,15 @@
+
+
+a, b, c = map(int, input().split())
+
+
+valores = [a, b, c]
+
+
+for v in sorted(valores):
+    print(v)
+
+print()  
+print(a)
+print(b)
+print(c)
